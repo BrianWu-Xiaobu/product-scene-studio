@@ -1,0 +1,10 @@
+{
+  "name": "product-scene-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "build": "vite build", "dev": "node --env-file=.env.local server.mjs", "start": "node --env-file=.env.local server.mjs" },
+  "dependencies": { "heic2any": "^0.0.4" },
+  "devDependencies": { "vite": "^6.4.1" },
+  "engines": { "node": ">=22" }
+}
